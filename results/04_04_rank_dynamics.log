@@ -1,0 +1,88 @@
+================================================================================
+EXPERIMENT 04: Representation Rank Dynamics (baseline vs aux × 3 seeds × 50k)
+Script: 04_rank_dynamics.py
+Exit code: 0
+Runtime: 310.8s (5.2 min)
+================================================================================
+
+=== STDOUT ===
+Device: cuda
+Rank Dynamics — Baseline vs Aux λ=0.05
+============================================================
+
+>>> Baseline | seed=42
+  [baseline|s=42] Ep  5000 | Test: 0.0% | Rank: 365 | PR: 214.8 | κ: 56.1
+  [baseline|s=42] Ep 10000 | Test: 0.0% | Rank: 366 | PR: 215.9 | κ: 55.7
+  [baseline|s=42] Ep 15000 | Test: 0.0% | Rank: 366 | PR: 214.9 | κ: 56.0
+  [baseline|s=42] Ep 20000 | Test: 0.1% | Rank: 248 | PR: 90.0 | κ: 247.6
+  [baseline|s=42] Ep 25000 | Test: 0.4% | Rank: 237 | PR: 72.3 | κ: 442.4
+  [baseline|s=42] Ep 30000 | Test: 0.4% | Rank: 237 | PR: 72.2 | κ: 443.8
+  [baseline|s=42] Ep 35000 | Test: 0.4% | Rank: 232 | PR: 69.1 | κ: 501.9
+  [baseline|s=42] Ep 40000 | Test: 0.6% | Rank: 164 | PR: 34.6 | κ: 3763.8
+  [baseline|s=42] Ep 45000 | Test: 1.3% | Rank: 134 | PR: 21.8 | κ: 27221.3
+  [baseline|s=42] Ep 50000 | Test: 1.2% | Rank: 134 | PR: 21.8 | κ: 27305.7
+
+>>> Aux 0.05 | seed=42
+  [aux_0.05|s=42] Ep  5000 | Test: 82.1% | Rank: 435 | PR: 351.2 | κ: 25.6
+  [aux_0.05|s=42] Ep 10000 | Test: 96.5% | Rank: 437 | PR: 357.0 | κ: 28.8
+  [aux_0.05|s=42] Ep 15000 | Test: 98.7% | Rank: 440 | PR: 363.8 | κ: 31.2
+  [aux_0.05|s=42] Ep 20000 | Test: 99.5% | Rank: 441 | PR: 367.5 | κ: 33.1
+  [aux_0.05|s=42] Ep 25000 | Test: 99.8% | Rank: 442 | PR: 368.8 | κ: 33.9
+  [aux_0.05|s=42] Ep 30000 | Test: 99.8% | Rank: 442 | PR: 369.8 | κ: 34.1
+  [aux_0.05|s=42] Ep 35000 | Test: 99.8% | Rank: 443 | PR: 370.3 | κ: 34.3
+  [aux_0.05|s=42] Ep 40000 | Test: 99.9% | Rank: 443 | PR: 370.8 | κ: 34.0
+  [aux_0.05|s=42] Ep 45000 | Test: 99.9% | Rank: 443 | PR: 371.4 | κ: 33.8
+  [aux_0.05|s=42] Ep 50000 | Test: 99.9% | Rank: 443 | PR: 371.9 | κ: 33.6
+
+>>> Baseline | seed=137
+  [baseline|s=137] Ep  5000 | Test: 0.0% | Rank: 365 | PR: 214.9 | κ: 56.1
+  [baseline|s=137] Ep 10000 | Test: 0.0% | Rank: 366 | PR: 215.8 | κ: 55.7
+  [baseline|s=137] Ep 15000 | Test: 0.1% | Rank: 365 | PR: 214.9 | κ: 56.2
+  [baseline|s=137] Ep 20000 | Test: 0.3% | Rank: 258 | PR: 99.3 | κ: 209.8
+  [baseline|s=137] Ep 25000 | Test: 0.9% | Rank: 235 | PR: 72.4 | κ: 467.8
+  [baseline|s=137] Ep 30000 | Test: 0.9% | Rank: 235 | PR: 72.3 | κ: 469.0
+  [baseline|s=137] Ep 35000 | Test: 0.8% | Rank: 231 | PR: 69.5 | κ: 515.2
+  [baseline|s=137] Ep 40000 | Test: 0.9% | Rank: 165 | PR: 36.1 | κ: 3651.2
+  [baseline|s=137] Ep 45000 | Test: 1.6% | Rank: 147 | PR: 25.8 | κ: 19003.1
+  [baseline|s=137] Ep 50000 | Test: 1.7% | Rank: 147 | PR: 25.8 | κ: 19048.0
+
+>>> Aux 0.05 | seed=137
+  [aux_0.05|s=137] Ep  5000 | Test: 86.6% | Rank: 433 | PR: 348.9 | κ: 26.1
+  [aux_0.05|s=137] Ep 10000 | Test: 97.3% | Rank: 434 | PR: 353.9 | κ: 29.8
+  [aux_0.05|s=137] Ep 15000 | Test: 99.3% | Rank: 437 | PR: 360.0 | κ: 33.3
+  [aux_0.05|s=137] Ep 20000 | Test: 99.8% | Rank: 439 | PR: 363.7 | κ: 36.3
+  [aux_0.05|s=137] Ep 25000 | Test: 99.9% | Rank: 439 | PR: 365.4 | κ: 36.6
+  [aux_0.05|s=137] Ep 30000 | Test: 99.9% | Rank: 440 | PR: 366.3 | κ: 36.1
+  [aux_0.05|s=137] Ep 35000 | Test: 99.9% | Rank: 440 | PR: 366.9 | κ: 36.4
+  [aux_0.05|s=137] Ep 40000 | Test: 99.9% | Rank: 441 | PR: 367.4 | κ: 36.6
+  [aux_0.05|s=137] Ep 45000 | Test: 99.9% | Rank: 441 | PR: 368.4 | κ: 37.0
+  [aux_0.05|s=137] Ep 50000 | Test: 100.0% | Rank: 441 | PR: 368.7 | κ: 36.7
+
+>>> Baseline | seed=2024
+  [baseline|s=2024] Ep  5000 | Test: 0.0% | Rank: 364 | PR: 213.8 | κ: 56.6
+  [baseline|s=2024] Ep 10000 | Test: 0.0% | Rank: 365 | PR: 214.9 | κ: 56.4
+  [baseline|s=2024] Ep 15000 | Test: 0.1% | Rank: 365 | PR: 214.0 | κ: 56.9
+  [baseline|s=2024] Ep 20000 | Test: 0.3% | Rank: 253 | PR: 94.4 | κ: 243.1
+  [baseline|s=2024] Ep 25000 | Test: 0.8% | Rank: 234 | PR: 69.6 | κ: 569.5
+  [baseline|s=2024] Ep 30000 | Test: 0.9% | Rank: 234 | PR: 69.6 | κ: 571.2
+  [baseline|s=2024] Ep 35000 | Test: 0.8% | Rank: 232 | PR: 67.6 | κ: 613.5
+  [baseline|s=2024] Ep 40000 | Test: 0.9% | Rank: 185 | PR: 42.2 | κ: 2377.5
+  [baseline|s=2024] Ep 45000 | Test: 1.8% | Rank: 132 | PR: 20.3 | κ: 109911.0
+  [baseline|s=2024] Ep 50000 | Test: 1.8% | Rank: 132 | PR: 20.3 | κ: 109966.6
+
+>>> Aux 0.05 | seed=2024
+  [aux_0.05|s=2024] Ep  5000 | Test: 88.6% | Rank: 434 | PR: 350.5 | κ: 26.1
+  [aux_0.05|s=2024] Ep 10000 | Test: 98.1% | Rank: 434 | PR: 354.3 | κ: 29.6
+  [aux_0.05|s=2024] Ep 15000 | Test: 99.4% | Rank: 437 | PR: 360.3 | κ: 29.4
+  [aux_0.05|s=2024] Ep 20000 | Test: 99.8% | Rank: 438 | PR: 363.9 | κ: 30.5
+  [aux_0.05|s=2024] Ep 25000 | Test: 99.8% | Rank: 439 | PR: 365.2 | κ: 32.0
+  [aux_0.05|s=2024] Ep 30000 | Test: 99.9% | Rank: 439 | PR: 365.9 | κ: 32.5
+  [aux_0.05|s=2024] Ep 35000 | Test: 99.9% | Rank: 440 | PR: 366.7 | κ: 32.6
+  [aux_0.05|s=2024] Ep 40000 | Test: 99.9% | Rank: 440 | PR: 367.3 | κ: 33.1
+  [aux_0.05|s=2024] Ep 45000 | Test: 99.9% | Rank: 440 | PR: 367.6 | κ: 33.0
+  [aux_0.05|s=2024] Ep 50000 | Test: 99.9% | Rank: 441 | PR: 368.2 | κ: 33.1
+
+Results saved to /home/psquare4000b/foundation_model_GP/beta_models/hybrid/t3/results/04_rank_dynamics.json
+Total time: 309s
+
+=== STDERR ===

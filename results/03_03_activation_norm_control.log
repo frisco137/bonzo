@@ -1,0 +1,162 @@
+================================================================================
+EXPERIMENT 03: Activation Norm Controls (6 variants × 3 seeds × 50k epochs)
+Script: 03_activation_norm_control.py
+Exit code: 0
+Runtime: 970.3s (16.2 min)
+================================================================================
+
+=== STDOUT ===
+Device: cuda
+Activation Norm Controls — Is it just ||h|| → 1?
+============================================================
+
+>>> baseline | seed=42
+  [baseline|s=42] Ep 10000 | Test: 0.0% | Rank: 366 | ||h||: 59.65±3.00
+  [baseline|s=42] Ep 20000 | Test: 0.1% | Rank: 248 | ||h||: 178.95±24.92
+  [baseline|s=42] Ep 30000 | Test: 0.5% | Rank: 233 | ||h||: 241.65±45.77
+  [baseline|s=42] Ep 40000 | Test: 0.4% | Rank: 165 | ||h||: 378.28±47.85
+  [baseline|s=42] Ep 50000 | Test: 1.1% | Rank: 136 | ||h||: 556.70±80.49
+    Grok onset: None
+
+>>> baseline | seed=137
+  [baseline|s=137] Ep 10000 | Test: 0.0% | Rank: 366 | ||h||: 59.09±2.67
+  [baseline|s=137] Ep 20000 | Test: 0.3% | Rank: 258 | ||h||: 162.01±18.12
+  [baseline|s=137] Ep 30000 | Test: 1.1% | Rank: 231 | ||h||: 238.76±38.03
+  [baseline|s=137] Ep 40000 | Test: 1.1% | Rank: 143 | ||h||: 434.69±45.83
+  [baseline|s=137] Ep 50000 | Test: 1.7% | Rank: 127 | ||h||: 562.24±75.70
+    Grok onset: None
+
+>>> baseline | seed=2024
+  [baseline|s=2024] Ep 10000 | Test: 0.0% | Rank: 365 | ||h||: 59.12±2.62
+  [baseline|s=2024] Ep 20000 | Test: 0.3% | Rank: 253 | ||h||: 166.47±17.41
+  [baseline|s=2024] Ep 30000 | Test: 1.1% | Rank: 231 | ||h||: 234.97±35.47
+  [baseline|s=2024] Ep 40000 | Test: 1.1% | Rank: 147 | ||h||: 418.24±40.66
+  [baseline|s=2024] Ep 50000 | Test: 1.7% | Rank: 128 | ||h||: 561.65±69.09
+    Grok onset: None
+
+>>> aux_l2_norm | seed=42
+  [aux_l2_norm|s=42] Ep 10000 | Test: 96.4% | Rank: 437 | ||h||: 3.53±0.20
+  [aux_l2_norm|s=42] Ep 20000 | Test: 99.5% | Rank: 441 | ||h||: 1.50±0.08
+  [aux_l2_norm|s=42] Ep 30000 | Test: 99.9% | Rank: 442 | ||h||: 1.17±0.05
+  [aux_l2_norm|s=42] Ep 40000 | Test: 99.9% | Rank: 443 | ||h||: 1.10±0.04
+  [aux_l2_norm|s=42] Ep 50000 | Test: 99.9% | Rank: 444 | ||h||: 1.07±0.04
+    Grok onset: 6500
+
+>>> aux_l2_norm | seed=137
+  [aux_l2_norm|s=137] Ep 10000 | Test: 97.9% | Rank: 434 | ||h||: 3.51±0.19
+  [aux_l2_norm|s=137] Ep 20000 | Test: 99.8% | Rank: 438 | ||h||: 1.49±0.08
+  [aux_l2_norm|s=137] Ep 30000 | Test: 76.1% | Rank: 417 | ||h||: 2.79±1.33
+  [aux_l2_norm|s=137] Ep 40000 | Test: 98.4% | Rank: 440 | ||h||: 1.25±0.08
+  [aux_l2_norm|s=137] Ep 50000 | Test: 98.6% | Rank: 441 | ||h||: 1.15±0.06
+    Grok onset: 6000
+
+>>> aux_l2_norm | seed=2024
+  [aux_l2_norm|s=2024] Ep 10000 | Test: 98.2% | Rank: 433 | ||h||: 3.50±0.20
+  [aux_l2_norm|s=2024] Ep 20000 | Test: 99.8% | Rank: 438 | ||h||: 1.50±0.08
+  [aux_l2_norm|s=2024] Ep 30000 | Test: 99.9% | Rank: 439 | ||h||: 1.18±0.05
+  [aux_l2_norm|s=2024] Ep 40000 | Test: 100.0% | Rank: 439 | ||h||: 1.10±0.04
+  [aux_l2_norm|s=2024] Ep 50000 | Test: 100.0% | Rank: 440 | ||h||: 1.08±0.04
+    Grok onset: 5500
+
+>>> norm_penalty | seed=42
+  [norm_penalty|s=42] Ep 10000 | Test: 69.2% | Rank: 463 | ||h||: 1.12±0.05
+  [norm_penalty|s=42] Ep 20000 | Test: 77.3% | Rank: 468 | ||h||: 1.00±0.01
+  [norm_penalty|s=42] Ep 30000 | Test: 79.9% | Rank: 469 | ||h||: 1.01±0.00
+  [norm_penalty|s=42] Ep 40000 | Test: 81.5% | Rank: 468 | ||h||: 0.99±0.00
+  [norm_penalty|s=42] Ep 50000 | Test: 81.9% | Rank: 469 | ||h||: 1.00±0.01
+    Grok onset: None
+
+>>> norm_penalty | seed=137
+  [norm_penalty|s=137] Ep 10000 | Test: 74.9% | Rank: 463 | ||h||: 1.12±0.05
+  [norm_penalty|s=137] Ep 20000 | Test: 82.4% | Rank: 468 | ||h||: 0.99±0.01
+  [norm_penalty|s=137] Ep 30000 | Test: 85.2% | Rank: 468 | ||h||: 1.01±0.00
+  [norm_penalty|s=137] Ep 40000 | Test: 86.1% | Rank: 469 | ||h||: 1.01±0.01
+  [norm_penalty|s=137] Ep 50000 | Test: 86.1% | Rank: 469 | ||h||: 1.00±0.00
+    Grok onset: None
+
+>>> norm_penalty | seed=2024
+  [norm_penalty|s=2024] Ep 10000 | Test: 62.1% | Rank: 465 | ||h||: 1.13±0.05
+  [norm_penalty|s=2024] Ep 20000 | Test: 71.7% | Rank: 470 | ||h||: 1.01±0.00
+  [norm_penalty|s=2024] Ep 30000 | Test: 75.6% | Rank: 470 | ||h||: 0.97±0.00
+  [norm_penalty|s=2024] Ep 40000 | Test: 76.6% | Rank: 471 | ||h||: 1.02±0.01
+  [norm_penalty|s=2024] Ep 50000 | Test: 77.7% | Rank: 469 | ||h||: 1.00±0.00
+    Grok onset: None
+
+>>> layernorm | seed=42
+  [layernorm|s=42] Ep 10000 | Test: 35.1% | Rank: 429 | ||h||: 3.18±0.94
+  [layernorm|s=42] Ep 20000 | Test: 78.7% | Rank: 422 | ||h||: 2.80±0.85
+  [layernorm|s=42] Ep 30000 | Test: 97.9% | Rank: 352 | ||h||: 3.65±0.96
+  [layernorm|s=42] Ep 40000 | Test: 99.2% | Rank: 303 | ||h||: 4.83±1.26
+  [layernorm|s=42] Ep 50000 | Test: 99.5% | Rank: 272 | ||h||: 6.04±1.58
+    Grok onset: 23000
+
+>>> layernorm | seed=137
+  [layernorm|s=137] Ep 10000 | Test: 37.0% | Rank: 429 | ||h||: 3.13±0.91
+  [layernorm|s=137] Ep 20000 | Test: 76.4% | Rank: 423 | ||h||: 2.74±0.84
+  [layernorm|s=137] Ep 30000 | Test: 97.2% | Rank: 359 | ||h||: 3.42±0.98
+  [layernorm|s=137] Ep 40000 | Test: 99.5% | Rank: 316 | ||h||: 4.44±1.22
+  [layernorm|s=137] Ep 50000 | Test: 99.7% | Rank: 287 | ||h||: 5.49±1.47
+    Grok onset: 23500
+
+>>> layernorm | seed=2024
+  [layernorm|s=2024] Ep 10000 | Test: 36.6% | Rank: 432 | ||h||: 3.11±0.87
+  [layernorm|s=2024] Ep 20000 | Test: 77.6% | Rank: 424 | ||h||: 2.75±0.82
+  [layernorm|s=2024] Ep 30000 | Test: 97.4% | Rank: 358 | ||h||: 3.39±0.94
+  [layernorm|s=2024] Ep 40000 | Test: 99.1% | Rank: 316 | ||h||: 4.29±1.13
+  [layernorm|s=2024] Ep 50000 | Test: 99.4% | Rank: 287 | ||h||: 5.29±1.37
+    Grok onset: 23500
+
+>>> batchnorm | seed=42
+  [batchnorm|s=42] Ep 10000 | Test: 13.0% | Rank: 437 | ||h||: 3.74±0.22
+  [batchnorm|s=42] Ep 20000 | Test: 53.6% | Rank: 439 | ||h||: 3.34±0.22
+  [batchnorm|s=42] Ep 30000 | Test: 61.0% | Rank: 409 | ||h||: 4.17±1.95
+  [batchnorm|s=42] Ep 40000 | Test: 58.2% | Rank: 408 | ||h||: 9.26±2.37
+  [batchnorm|s=42] Ep 50000 | Test: 63.3% | Rank: 401 | ||h||: 7.73±2.82
+    Grok onset: None
+
+>>> batchnorm | seed=137
+  [batchnorm|s=137] Ep 10000 | Test: 11.2% | Rank: 437 | ||h||: 3.71±0.21
+  [batchnorm|s=137] Ep 20000 | Test: 51.6% | Rank: 439 | ||h||: 3.32±0.21
+  [batchnorm|s=137] Ep 30000 | Test: 61.2% | Rank: 394 | ||h||: 4.46±2.44
+  [batchnorm|s=137] Ep 40000 | Test: 58.6% | Rank: 403 | ||h||: 9.22±1.90
+  [batchnorm|s=137] Ep 50000 | Test: 61.5% | Rank: 394 | ||h||: 7.83±2.98
+    Grok onset: None
+
+>>> batchnorm | seed=2024
+  [batchnorm|s=2024] Ep 10000 | Test: 11.1% | Rank: 438 | ||h||: 3.63±0.21
+  [batchnorm|s=2024] Ep 20000 | Test: 50.4% | Rank: 440 | ||h||: 3.26±0.21
+  [batchnorm|s=2024] Ep 30000 | Test: 56.9% | Rank: 406 | ||h||: 4.07±1.86
+  [batchnorm|s=2024] Ep 40000 | Test: 54.3% | Rank: 410 | ||h||: 8.67±1.62
+  [batchnorm|s=2024] Ep 50000 | Test: 58.0% | Rank: 402 | ||h||: 6.52±2.28
+    Grok onset: None
+
+>>> specnorm | seed=42
+  [specnorm|s=42] Ep 10000 | Test: 96.0% | Rank: 360 | ||h||: 55.00±1.14
+  [specnorm|s=42] Ep 20000 | Test: 99.9% | Rank: 361 | ||h||: 70.83±1.37
+  [specnorm|s=42] Ep 30000 | Test: 100.0% | Rank: 355 | ||h||: 82.37±1.45
+  [specnorm|s=42] Ep 40000 | Test: 100.0% | Rank: 353 | ||h||: 86.34±2.13
+  [specnorm|s=42] Ep 50000 | Test: 100.0% | Rank: 350 | ||h||: 88.83±2.50
+    Grok onset: 8000
+
+>>> specnorm | seed=137
+  [specnorm|s=137] Ep 10000 | Test: 96.7% | Rank: 362 | ||h||: 54.89±1.16
+  [specnorm|s=137] Ep 20000 | Test: 100.0% | Rank: 362 | ||h||: 70.29±1.39
+  [specnorm|s=137] Ep 30000 | Test: 100.0% | Rank: 356 | ||h||: 81.67±1.38
+  [specnorm|s=137] Ep 40000 | Test: 100.0% | Rank: 353 | ||h||: 86.40±2.11
+  [specnorm|s=137] Ep 50000 | Test: 100.0% | Rank: 350 | ||h||: 88.85±2.60
+    Grok onset: 8000
+
+>>> specnorm | seed=2024
+  [specnorm|s=2024] Ep 10000 | Test: 96.1% | Rank: 359 | ||h||: 55.78±1.04
+  [specnorm|s=2024] Ep 20000 | Test: 99.9% | Rank: 358 | ||h||: 70.81±1.25
+  [specnorm|s=2024] Ep 30000 | Test: 100.0% | Rank: 352 | ||h||: 82.24±1.28
+  [specnorm|s=2024] Ep 40000 | Test: 100.0% | Rank: 349 | ||h||: 86.56±2.01
+  [specnorm|s=2024] Ep 50000 | Test: 100.0% | Rank: 348 | ||h||: 85.97±1.70
+    Grok onset: 8500
+
+Results saved to /home/psquare4000b/foundation_model_GP/beta_models/hybrid/t3/results/03_activation_norm_controls.json
+Total time: 969s
+
+=== STDERR ===
+/home/psquare4000b/foundation_model_GP/beta_models/hybrid/t3/03_activation_norm_control.py:296: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  ax.legend(fontsize=7)

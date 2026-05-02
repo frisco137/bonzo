@@ -1,0 +1,162 @@
+================================================================================
+EXPERIMENT 02: Projection Ablations (6 proj types × 3 seeds × 50k epochs)
+Script: 02_projection_ablations.py
+Exit code: 0
+Runtime: 1118.0s (18.6 min)
+================================================================================
+
+=== STDOUT ===
+Device: cuda
+Projection Ablations — λ=0.05, 3 seeds
+============================================================
+
+>>> proj_l2 | seed=42
+  [proj_l2|s=42] Ep 10000 | Test: 96.3% | Rank: 436
+  [proj_l2|s=42] Ep 20000 | Test: 99.5% | Rank: 441
+  [proj_l2|s=42] Ep 30000 | Test: 99.9% | Rank: 442
+  [proj_l2|s=42] Ep 40000 | Test: 99.9% | Rank: 443
+  [proj_l2|s=42] Ep 50000 | Test: 99.9% | Rank: 444
+    Grok onset: 7000
+
+>>> proj_l2 | seed=137
+  [proj_l2|s=137] Ep 10000 | Test: 97.7% | Rank: 434
+  [proj_l2|s=137] Ep 20000 | Test: 99.8% | Rank: 438
+  [proj_l2|s=137] Ep 30000 | Test: 99.9% | Rank: 440
+  [proj_l2|s=137] Ep 40000 | Test: 100.0% | Rank: 440
+  [proj_l2|s=137] Ep 50000 | Test: 99.9% | Rank: 441
+    Grok onset: 6000
+
+>>> proj_l2 | seed=2024
+  [proj_l2|s=2024] Ep 10000 | Test: 98.2% | Rank: 434
+  [proj_l2|s=2024] Ep 20000 | Test: 99.8% | Rank: 438
+  [proj_l2|s=2024] Ep 30000 | Test: 99.9% | Rank: 439
+  [proj_l2|s=2024] Ep 40000 | Test: 99.9% | Rank: 439
+  [proj_l2|s=2024] Ep 50000 | Test: 99.9% | Rank: 440
+    Grok onset: 5500
+
+>>> proj_linear | seed=42
+  [proj_linear|s=42] Ep 10000 | Test: 0.0% | Rank: 376
+  [proj_linear|s=42] Ep 20000 | Test: 15.6% | Rank: 429
+  [proj_linear|s=42] Ep 30000 | Test: 75.0% | Rank: 163
+  [proj_linear|s=42] Ep 40000 | Test: 66.0% | Rank: 8
+  [proj_linear|s=42] Ep 50000 | Test: 80.5% | Rank: 4
+    Grok onset: None
+
+>>> proj_linear | seed=137
+  [proj_linear|s=137] Ep 10000 | Test: 0.0% | Rank: 375
+  [proj_linear|s=137] Ep 20000 | Test: 18.7% | Rank: 427
+  [proj_linear|s=137] Ep 30000 | Test: 82.7% | Rank: 106
+  [proj_linear|s=137] Ep 40000 | Test: 74.5% | Rank: 7
+  [proj_linear|s=137] Ep 50000 | Test: 86.4% | Rank: 3
+    Grok onset: None
+
+>>> proj_linear | seed=2024
+  [proj_linear|s=2024] Ep 10000 | Test: 0.0% | Rank: 376
+  [proj_linear|s=2024] Ep 20000 | Test: 18.9% | Rank: 428
+  [proj_linear|s=2024] Ep 30000 | Test: 82.3% | Rank: 131
+  [proj_linear|s=2024] Ep 40000 | Test: 75.8% | Rank: 6
+  [proj_linear|s=2024] Ep 50000 | Test: 85.7% | Rank: 2
+    Grok onset: None
+
+>>> proj_lowrank | seed=42
+  [proj_lowrank|s=42] Ep 10000 | Test: 67.6% | Rank: 96
+  [proj_lowrank|s=42] Ep 20000 | Test: 83.4% | Rank: 94
+  [proj_lowrank|s=42] Ep 30000 | Test: 85.7% | Rank: 69
+  [proj_lowrank|s=42] Ep 40000 | Test: 74.0% | Rank: 41
+  [proj_lowrank|s=42] Ep 50000 | Test: 72.4% | Rank: 26
+    Grok onset: None
+
+>>> proj_lowrank | seed=137
+  [proj_lowrank|s=137] Ep 10000 | Test: 77.2% | Rank: 88
+  [proj_lowrank|s=137] Ep 20000 | Test: 91.2% | Rank: 87
+  [proj_lowrank|s=137] Ep 30000 | Test: 95.7% | Rank: 66
+  [proj_lowrank|s=137] Ep 40000 | Test: 93.5% | Rank: 39
+  [proj_lowrank|s=137] Ep 50000 | Test: 88.1% | Rank: 23
+    Grok onset: 19500
+
+>>> proj_lowrank | seed=2024
+  [proj_lowrank|s=2024] Ep 10000 | Test: 71.4% | Rank: 90
+  [proj_lowrank|s=2024] Ep 20000 | Test: 87.4% | Rank: 90
+  [proj_lowrank|s=2024] Ep 30000 | Test: 91.8% | Rank: 73
+  [proj_lowrank|s=2024] Ep 40000 | Test: 80.2% | Rank: 45
+  [proj_lowrank|s=2024] Ep 50000 | Test: 76.3% | Rank: 28
+    Grok onset: 23000
+
+>>> proj_mlp | seed=42
+  [proj_mlp|s=42] Ep 10000 | Test: 61.8% | Rank: 124
+  [proj_mlp|s=42] Ep 20000 | Test: 83.5% | Rank: 95
+  [proj_mlp|s=42] Ep 30000 | Test: 87.7% | Rank: 87
+  [proj_mlp|s=42] Ep 40000 | Test: 89.2% | Rank: 82
+  [proj_mlp|s=42] Ep 50000 | Test: 90.5% | Rank: 79
+    Grok onset: 45500
+
+>>> proj_mlp | seed=137
+  [proj_mlp|s=137] Ep 10000 | Test: 73.6% | Rank: 118
+  [proj_mlp|s=137] Ep 20000 | Test: 94.0% | Rank: 84
+  [proj_mlp|s=137] Ep 30000 | Test: 96.6% | Rank: 76
+  [proj_mlp|s=137] Ep 40000 | Test: 97.8% | Rank: 70
+  [proj_mlp|s=137] Ep 50000 | Test: 98.6% | Rank: 66
+    Grok onset: 15500
+
+>>> proj_mlp | seed=2024
+  [proj_mlp|s=2024] Ep 10000 | Test: 69.5% | Rank: 115
+  [proj_mlp|s=2024] Ep 20000 | Test: 86.9% | Rank: 87
+  [proj_mlp|s=2024] Ep 30000 | Test: 89.9% | Rank: 81
+  [proj_mlp|s=2024] Ep 40000 | Test: 91.6% | Rank: 76
+  [proj_mlp|s=2024] Ep 50000 | Test: 92.6% | Rank: 74
+    Grok onset: 29500
+
+>>> proj_standardize | seed=42
+  [proj_standardize|s=42] Ep 10000 | Test: 3.7% | Rank: 489
+  [proj_standardize|s=42] Ep 20000 | Test: 1.1% | Rank: 498
+  [proj_standardize|s=42] Ep 30000 | Test: 1.0% | Rank: 493
+  [proj_standardize|s=42] Ep 40000 | Test: 0.8% | Rank: 491
+  [proj_standardize|s=42] Ep 50000 | Test: 0.7% | Rank: 489
+    Grok onset: None
+
+>>> proj_standardize | seed=137
+  [proj_standardize|s=137] Ep 10000 | Test: 4.2% | Rank: 486
+  [proj_standardize|s=137] Ep 20000 | Test: 0.7% | Rank: 498
+  [proj_standardize|s=137] Ep 30000 | Test: 0.8% | Rank: 492
+  [proj_standardize|s=137] Ep 40000 | Test: 0.7% | Rank: 490
+  [proj_standardize|s=137] Ep 50000 | Test: 0.8% | Rank: 488
+    Grok onset: None
+
+>>> proj_standardize | seed=2024
+  [proj_standardize|s=2024] Ep 10000 | Test: 4.7% | Rank: 487
+  [proj_standardize|s=2024] Ep 20000 | Test: 0.9% | Rank: 498
+  [proj_standardize|s=2024] Ep 30000 | Test: 0.8% | Rank: 493
+  [proj_standardize|s=2024] Ep 40000 | Test: 0.8% | Rank: 490
+  [proj_standardize|s=2024] Ep 50000 | Test: 0.8% | Rank: 489
+    Grok onset: None
+
+>>> proj_softmax | seed=42
+  [proj_softmax|s=42] Ep 10000 | Test: 96.9% | Rank: 436
+  [proj_softmax|s=42] Ep 20000 | Test: 96.2% | Rank: 443
+  [proj_softmax|s=42] Ep 30000 | Test: 98.6% | Rank: 446
+  [proj_softmax|s=42] Ep 40000 | Test: 94.9% | Rank: 439
+  [proj_softmax|s=42] Ep 50000 | Test: 89.1% | Rank: 405
+    Grok onset: 6500
+
+>>> proj_softmax | seed=137
+  [proj_softmax|s=137] Ep 10000 | Test: 98.0% | Rank: 434
+  [proj_softmax|s=137] Ep 20000 | Test: 94.3% | Rank: 440
+  [proj_softmax|s=137] Ep 30000 | Test: 99.0% | Rank: 445
+  [proj_softmax|s=137] Ep 40000 | Test: 94.5% | Rank: 420
+  [proj_softmax|s=137] Ep 50000 | Test: 60.1% | Rank: 361
+    Grok onset: 5500
+
+>>> proj_softmax | seed=2024
+  [proj_softmax|s=2024] Ep 10000 | Test: 98.0% | Rank: 434
+  [proj_softmax|s=2024] Ep 20000 | Test: 99.9% | Rank: 441
+  [proj_softmax|s=2024] Ep 30000 | Test: 98.8% | Rank: 433
+  [proj_softmax|s=2024] Ep 40000 | Test: 94.5% | Rank: 400
+  [proj_softmax|s=2024] Ep 50000 | Test: 88.9% | Rank: 368
+    Grok onset: 5000
+
+Results saved to /home/psquare4000b/foundation_model_GP/beta_models/hybrid/t3/results/02_projection_ablations.json
+Total time: 1117s
+
+=== STDERR ===
+/home/psquare4000b/foundation_model_GP/beta_models/hybrid/t3/02_projection_ablations.py:115: UserWarning: torch.linalg.svd: During SVD computation with the selected cusolver driver, batches 0 failed to converge. A more accurate method will be used to compute the SVD as a fallback. Check doc at https://pytorch.org/docs/stable/generated/torch.linalg.svd.html (Triggered internally at /pytorch/aten/src/ATen/native/cuda/linalg/BatchLinearAlgebraLib.cpp:692.)
+  S = torch.linalg.svdvals(H.float())

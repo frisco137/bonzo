@@ -1,0 +1,194 @@
+/home/psquare4000b/foundation_model_GP/beta_models/hybrid/t3/13_modadd_transformer.py:56: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.transformer = nn.TransformerEncoder(encoder_layer, num_layers=n_layers)
+/home/psquare4000b/foundation_model_GP/beta_models/hybrid/t3/13_modadd_transformer.py:56: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.transformer = nn.TransformerEncoder(encoder_layer, num_layers=n_layers)
+Device: cuda
+======================================================================
+Experiment 13: Modular Addition on Small Transformer
+======================================================================
+
+>>> baseline_wd001 | seed=42
+  [baseline_wd001|s=42]  5000 | Test: 13.3% | Rank: 107 | ||h||: 13.5
+  [baseline_wd001|s=42] 10000 | Test: 17.8% | Rank: 106 | ||h||: 13.5
+  [baseline_wd001|s=42] 15000 | Test: 22.0% | Rank: 105 | ||h||: 13.4
+  [baseline_wd001|s=42] 20000 | Test: 26.4% | Rank: 103 | ||h||: 13.8
+  [baseline_wd001|s=42] 25000 | Test: 4.9% | Rank: 109 | ||h||: 14.1
+  [baseline_wd001|s=42] 30000 | Test: 8.4% | Rank: 107 | ||h||: 14.1
+  [baseline_wd001|s=42] 35000 | Test: 12.5% | Rank: 105 | ||h||: 14.2
+  [baseline_wd001|s=42] 40000 | Test: 16.5% | Rank: 102 | ||h||: 14.6
+  [baseline_wd001|s=42] 45000 | Test: 10.2% | Rank: 106 | ||h||: 14.5
+  [baseline_wd001|s=42] 50000 | Test: 16.2% | Rank: 105 | ||h||: 14.4
+
+>>> baseline_wd001 | seed=137
+  [baseline_wd001|s=137]  5000 | Test: 28.6% | Rank: 106 | ||h||: 13.3
+  [baseline_wd001|s=137] 10000 | Test: 32.9% | Rank: 104 | ||h||: 13.3
+  [baseline_wd001|s=137] 15000 | Test: 36.1% | Rank: 104 | ||h||: 13.3
+  [baseline_wd001|s=137] 20000 | Test: 0.6% | Rank: 79 | ||h||: 12.4
+  [baseline_wd001|s=137] 25000 | Test: 13.4% | Rank: 106 | ||h||: 13.3
+  [baseline_wd001|s=137] 30000 | Test: 18.5% | Rank: 104 | ||h||: 13.3
+  [baseline_wd001|s=137] 35000 | Test: 22.8% | Rank: 101 | ||h||: 13.6
+  [baseline_wd001|s=137] 40000 | Test: 26.5% | Rank: 98 | ||h||: 14.0
+  [baseline_wd001|s=137] 45000 | Test: 10.5% | Rank: 97 | ||h||: 16.8
+  [baseline_wd001|s=137] 50000 | Test: 14.5% | Rank: 97 | ||h||: 16.7
+
+>>> baseline_wd001 | seed=2024
+  [baseline_wd001|s=2024]  5000 | Test: 13.8% | Rank: 107 | ||h||: 13.4
+  [baseline_wd001|s=2024] 10000 | Test: 18.1% | Rank: 105 | ||h||: 13.4
+  [baseline_wd001|s=2024] 15000 | Test: 21.8% | Rank: 105 | ||h||: 13.3
+  [baseline_wd001|s=2024] 20000 | Test: 26.3% | Rank: 102 | ||h||: 13.7
+  [baseline_wd001|s=2024] 25000 | Test: 15.2% | Rank: 109 | ||h||: 13.4
+  [baseline_wd001|s=2024] 30000 | Test: 23.2% | Rank: 106 | ||h||: 13.3
+  [baseline_wd001|s=2024] 35000 | Test: 29.2% | Rank: 104 | ||h||: 13.5
+  [baseline_wd001|s=2024] 40000 | Test: 33.8% | Rank: 102 | ||h||: 13.8
+  [baseline_wd001|s=2024] 45000 | Test: 41.6% | Rank: 43 | ||h||: 40.5
+  [baseline_wd001|s=2024] 50000 | Test: 45.7% | Rank: 6 | ||h||: 123.5
+
+>>> baseline_wd005 | seed=42
+  [baseline_wd005|s=42]  5000 | Test: 21.9% | Rank: 106 | ||h||: 11.8
+  [baseline_wd005|s=42] 10000 | Test: 33.3% | Rank: 101 | ||h||: 10.9
+  [baseline_wd005|s=42] 15000 | Test: 14.3% | Rank: 104 | ||h||: 10.9
+  [baseline_wd005|s=42] 20000 | Test: 27.4% | Rank: 95 | ||h||: 11.0
+  [baseline_wd005|s=42] 25000 | Test: 34.5% | Rank: 79 | ||h||: 12.5
+  [baseline_wd005|s=42] 30000 | Test: 9.2% | Rank: 79 | ||h||: 17.0
+  [baseline_wd005|s=42] 35000 | Test: 18.2% | Rank: 87 | ||h||: 14.8
+  [baseline_wd005|s=42] 40000 | Test: 29.0% | Rank: 84 | ||h||: 13.7
+  [baseline_wd005|s=42] 45000 | Test: 81.8% | Rank: 66 | ||h||: 16.2
+  [baseline_wd005|s=42] 50000 | Test: 93.1% | Rank: 71 | ||h||: 14.5
+
+>>> baseline_wd005 | seed=137
+  [baseline_wd005|s=137]  5000 | Test: 36.7% | Rank: 105 | ||h||: 11.6
+  [baseline_wd005|s=137] 10000 | Test: 43.6% | Rank: 101 | ||h||: 10.8
+  [baseline_wd005|s=137] 15000 | Test: 5.8% | Rank: 104 | ||h||: 11.1
+  [baseline_wd005|s=137] 20000 | Test: 10.2% | Rank: 93 | ||h||: 11.3
+  [baseline_wd005|s=137] 25000 | Test: 12.5% | Rank: 77 | ||h||: 12.9
+  [baseline_wd005|s=137] 30000 | Test: 90.2% | Rank: 59 | ||h||: 15.4
+  [baseline_wd005|s=137] 35000 | Test: 98.8% | Rank: 59 | ||h||: 14.9
+  [baseline_wd005|s=137] 40000 | Test: 99.8% | Rank: 48 | ||h||: 16.4
+  [baseline_wd005|s=137] 45000 | Test: 100.0% | Rank: 39 | ||h||: 17.7
+  [baseline_wd005|s=137] 50000 | Test: 100.0% | Rank: 37 | ||h||: 15.8
+
+>>> baseline_wd005 | seed=2024
+  [baseline_wd005|s=2024]  5000 | Test: 21.9% | Rank: 107 | ||h||: 11.8
+  [baseline_wd005|s=2024] 10000 | Test: 34.2% | Rank: 102 | ||h||: 10.9
+  [baseline_wd005|s=2024] 15000 | Test: 2.2% | Rank: 104 | ||h||: 11.1
+  [baseline_wd005|s=2024] 20000 | Test: 4.0% | Rank: 95 | ||h||: 11.0
+  [baseline_wd005|s=2024] 25000 | Test: 4.5% | Rank: 80 | ||h||: 12.3
+  [baseline_wd005|s=2024] 30000 | Test: 8.3% | Rank: 63 | ||h||: 15.4
+  [baseline_wd005|s=2024] 35000 | Test: 11.6% | Rank: 82 | ||h||: 14.3
+  [baseline_wd005|s=2024] 40000 | Test: 18.1% | Rank: 78 | ||h||: 13.5
+  [baseline_wd005|s=2024] 45000 | Test: 82.2% | Rank: 28 | ||h||: 15.1
+  [baseline_wd005|s=2024] 50000 | Test: 96.5% | Rank: 68 | ||h||: 15.0
+
+>>> baseline_wd01 | seed=42
+  [baseline_wd01|s=42]  5000 | Test: 33.8% | Rank: 104 | ||h||: 10.3
+  [baseline_wd01|s=42] 10000 | Test: 12.5% | Rank: 97 | ||h||: 10.0
+  [baseline_wd01|s=42] 15000 | Test: 26.7% | Rank: 71 | ||h||: 12.6
+  [baseline_wd01|s=42] 20000 | Test: 57.7% | Rank: 66 | ||h||: 10.9
+  [baseline_wd01|s=42] 25000 | Test: 100.0% | Rank: 61 | ||h||: 11.4
+  [baseline_wd01|s=42] 30000 | Test: 100.0% | Rank: 47 | ||h||: 12.3
+  [baseline_wd01|s=42] 35000 | Test: 100.0% | Rank: 41 | ||h||: 12.9
+  [baseline_wd01|s=42] 40000 | Test: 100.0% | Rank: 35 | ||h||: 12.1
+  [baseline_wd01|s=42] 45000 | Test: 100.0% | Rank: 35 | ||h||: 11.7
+  [baseline_wd01|s=42] 50000 | Test: 100.0% | Rank: 34 | ||h||: 12.3
+
+>>> baseline_wd01 | seed=137
+  [baseline_wd01|s=137]  5000 | Test: 43.5% | Rank: 104 | ||h||: 10.2
+  [baseline_wd01|s=137] 10000 | Test: 38.9% | Rank: 92 | ||h||: 10.2
+  [baseline_wd01|s=137] 15000 | Test: 99.5% | Rank: 61 | ||h||: 11.7
+  [baseline_wd01|s=137] 20000 | Test: 100.0% | Rank: 48 | ||h||: 12.2
+  [baseline_wd01|s=137] 25000 | Test: 100.0% | Rank: 29 | ||h||: 15.3
+  [baseline_wd01|s=137] 30000 | Test: 99.9% | Rank: 33 | ||h||: 14.2
+  [baseline_wd01|s=137] 35000 | Test: 100.0% | Rank: 37 | ||h||: 11.0
+  [baseline_wd01|s=137] 40000 | Test: 100.0% | Rank: 42 | ||h||: 10.2
+  [baseline_wd01|s=137] 45000 | Test: 100.0% | Rank: 40 | ||h||: 11.5
+  [baseline_wd01|s=137] 50000 | Test: 1.4% | Rank: 2 | ||h||: 3.1
+
+>>> baseline_wd01 | seed=2024
+  [baseline_wd01|s=2024]  5000 | Test: 33.6% | Rank: 104 | ||h||: 10.2
+  [baseline_wd01|s=2024] 10000 | Test: 8.8% | Rank: 96 | ||h||: 10.5
+  [baseline_wd01|s=2024] 15000 | Test: 0.8% | Rank: 2 | ||h||: 5.3
+  [baseline_wd01|s=2024] 20000 | Test: 48.9% | Rank: 87 | ||h||: 11.6
+  [baseline_wd01|s=2024] 25000 | Test: 100.0% | Rank: 49 | ||h||: 13.9
+  [baseline_wd01|s=2024] 30000 | Test: 100.0% | Rank: 57 | ||h||: 12.2
+  [baseline_wd01|s=2024] 35000 | Test: 100.0% | Rank: 48 | ||h||: 13.4
+  [baseline_wd01|s=2024] 40000 | Test: 99.9% | Rank: 38 | ||h||: 13.8
+  [baseline_wd01|s=2024] 45000 | Test: 100.0% | Rank: 32 | ||h||: 12.9
+  [baseline_wd01|s=2024] 50000 | Test: 100.0% | Rank: 40 | ||h||: 12.5
+
+>>> aux_005 | seed=42
+  [aux_005|s=42]  5000 | Test: 27.0% | Rank: 91 | ||h||: 3.6
+  [aux_005|s=42] 10000 | Test: 9.5% | Rank: 101 | ||h||: 4.7
+  [aux_005|s=42] 15000 | Test: 24.6% | Rank: 93 | ||h||: 3.0
+  [aux_005|s=42] 20000 | Test: 17.9% | Rank: 101 | ||h||: 4.4
+  [aux_005|s=42] 25000 | Test: 38.5% | Rank: 93 | ||h||: 2.7
+  [aux_005|s=42] 30000 | Test: 44.9% | Rank: 87 | ||h||: 2.0
+  [aux_005|s=42] 35000 | Test: 3.0% | Rank: 96 | ||h||: 5.2
+  [aux_005|s=42] 40000 | Test: 10.9% | Rank: 95 | ||h||: 2.3
+  [aux_005|s=42] 45000 | Test: 22.5% | Rank: 88 | ||h||: 1.7
+  [aux_005|s=42] 50000 | Test: 29.2% | Rank: 81 | ||h||: 1.3
+
+>>> aux_005 | seed=137
+  [aux_005|s=137]  5000 | Test: 40.1% | Rank: 92 | ||h||: 3.6
+  [aux_005|s=137] 10000 | Test: 5.8% | Rank: 108 | ||h||: 5.5
+  [aux_005|s=137] 15000 | Test: 15.5% | Rank: 98 | ||h||: 3.2
+  [aux_005|s=137] 20000 | Test: 4.5% | Rank: 95 | ||h||: 5.4
+  [aux_005|s=137] 25000 | Test: 10.7% | Rank: 93 | ||h||: 2.7
+  [aux_005|s=137] 30000 | Test: 13.9% | Rank: 86 | ||h||: 1.9
+  [aux_005|s=137] 35000 | Test: 28.5% | Rank: 87 | ||h||: 3.0
+  [aux_005|s=137] 40000 | Test: 40.0% | Rank: 86 | ||h||: 1.9
+  [aux_005|s=137] 45000 | Test: 47.2% | Rank: 81 | ||h||: 1.4
+  [aux_005|s=137] 50000 | Test: 50.4% | Rank: 79 | ||h||: 1.1
+
+>>> aux_005 | seed=2024
+  [aux_005|s=2024]  5000 | Test: 25.8% | Rank: 92 | ||h||: 3.6
+  [aux_005|s=2024] 10000 | Test: 4.9% | Rank: 105 | ||h||: 5.0
+  [aux_005|s=2024] 15000 | Test: 16.6% | Rank: 95 | ||h||: 3.0
+  [aux_005|s=2024] 20000 | Test: 2.8% | Rank: 99 | ||h||: 6.2
+  [aux_005|s=2024] 25000 | Test: 10.0% | Rank: 95 | ||h||: 2.8
+  [aux_005|s=2024] 30000 | Test: 16.4% | Rank: 87 | ||h||: 2.0
+  [aux_005|s=2024] 35000 | Test: 18.2% | Rank: 80 | ||h||: 1.5
+  [aux_005|s=2024] 40000 | Test: 14.7% | Rank: 90 | ||h||: 2.7
+  [aux_005|s=2024] 45000 | Test: 23.2% | Rank: 92 | ||h||: 1.7
+  [aux_005|s=2024] 50000 | Test: 31.5% | Rank: 85 | ||h||: 1.4
+
+>>> detach_005 | seed=42
+  [detach_005|s=42]  5000 | Test: 27.1% | Rank: 92 | ||h||: 3.6
+  [detach_005|s=42] 10000 | Test: 12.5% | Rank: 108 | ||h||: 4.9
+  [detach_005|s=42] 15000 | Test: 28.9% | Rank: 96 | ||h||: 3.0
+  [detach_005|s=42] 20000 | Test: 37.8% | Rank: 88 | ||h||: 2.1
+  [detach_005|s=42] 25000 | Test: 14.5% | Rank: 96 | ||h||: 2.7
+  [detach_005|s=42] 30000 | Test: 21.7% | Rank: 87 | ||h||: 2.0
+  [detach_005|s=42] 35000 | Test: 11.5% | Rank: 90 | ||h||: 3.7
+  [detach_005|s=42] 40000 | Test: 24.6% | Rank: 88 | ||h||: 2.2
+  [detach_005|s=42] 45000 | Test: 34.3% | Rank: 82 | ||h||: 1.6
+  [detach_005|s=42] 50000 | Test: 21.1% | Rank: 79 | ||h||: 3.0
+
+>>> detach_005 | seed=137
+  [detach_005|s=137]  5000 | Test: 40.6% | Rank: 92 | ||h||: 3.6
+  [detach_005|s=137] 10000 | Test: 4.9% | Rank: 102 | ||h||: 4.9
+  [detach_005|s=137] 15000 | Test: 8.8% | Rank: 93 | ||h||: 3.0
+  [detach_005|s=137] 20000 | Test: 2.2% | Rank: 98 | ||h||: 3.6
+  [detach_005|s=137] 25000 | Test: 3.0% | Rank: 88 | ||h||: 2.4
+  [detach_005|s=137] 30000 | Test: 5.6% | Rank: 87 | ||h||: 3.3
+  [detach_005|s=137] 35000 | Test: 8.3% | Rank: 86 | ||h||: 2.2
+  [detach_005|s=137] 40000 | Test: 8.6% | Rank: 81 | ||h||: 1.6
+  [detach_005|s=137] 45000 | Test: 8.4% | Rank: 77 | ||h||: 1.2
+  [detach_005|s=137] 50000 | Test: 10.8% | Rank: 72 | ||h||: 1.9
+
+>>> detach_005 | seed=2024
+  [detach_005|s=2024]  5000 | Test: 26.7% | Rank: 92 | ||h||: 3.6
+  [detach_005|s=2024] 10000 | Test: 7.6% | Rank: 107 | ||h||: 5.0
+  [detach_005|s=2024] 15000 | Test: 21.7% | Rank: 96 | ||h||: 3.0
+  [detach_005|s=2024] 20000 | Test: 2.4% | Rank: 104 | ||h||: 5.1
+  [detach_005|s=2024] 25000 | Test: 6.2% | Rank: 96 | ||h||: 3.0
+  [detach_005|s=2024] 30000 | Test: 9.0% | Rank: 88 | ||h||: 2.1
+  [detach_005|s=2024] 35000 | Test: 4.3% | Rank: 97 | ||h||: 4.2
+  [detach_005|s=2024] 40000 | Test: 10.5% | Rank: 93 | ||h||: 2.5
+  [detach_005|s=2024] 45000 | Test: 15.6% | Rank: 87 | ||h||: 1.7
+  [detach_005|s=2024] 50000 | Test: 16.7% | Rank: 80 | ||h||: 1.3
+
+Results saved to /home/psquare4000b/foundation_model_GP/beta_models/hybrid/t3/results/13_modadd_transformer.json
+Total time: 8010s
+
+======================================================================
+  13_modadd_transformer.py: SUCCESS in 8011s (133.5 min)

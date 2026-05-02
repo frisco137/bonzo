@@ -1,0 +1,52 @@
+================================================================================
+EXPERIMENT 06: Gradient Conflict Analysis (3 seeds × 50k epochs, fine-grained)
+Script: 06_gradient_analysis.py
+Exit code: 0
+Runtime: 355.1s (5.9 min)
+================================================================================
+
+=== STDOUT ===
+Device: cuda
+Gradient Conflict Analysis — Aux λ=0.05
+============================================================
+
+>>> Seed 42
+  [seed=42] Epoch  5000 | Test: 82.3% | Rank: 435 | cos(CE,aux): -0.9971
+  [seed=42] Epoch 10000 | Test: 96.4% | Rank: 436 | cos(CE,aux): -0.9990
+  [seed=42] Epoch 15000 | Test: 98.8% | Rank: 439 | cos(CE,aux): -0.9989
+  [seed=42] Epoch 20000 | Test: 99.7% | Rank: 441 | cos(CE,aux): -0.9992
+  [seed=42] Epoch 25000 | Test: 99.9% | Rank: 442 | cos(CE,aux): -0.9989
+  [seed=42] Epoch 30000 | Test: 99.9% | Rank: 442 | cos(CE,aux): -0.9990
+  [seed=42] Epoch 35000 | Test: 99.9% | Rank: 442 | cos(CE,aux): -0.9968
+  [seed=42] Epoch 40000 | Test: 99.9% | Rank: 443 | cos(CE,aux): -0.9974
+  [seed=42] Epoch 45000 | Test: 99.9% | Rank: 443 | cos(CE,aux): -0.9978
+  [seed=42] Epoch 50000 | Test: 99.9% | Rank: 443 | cos(CE,aux): -0.9989
+
+>>> Seed 137
+  [seed=137] Epoch  5000 | Test: 87.0% | Rank: 433 | cos(CE,aux): -0.9972
+  [seed=137] Epoch 10000 | Test: 97.9% | Rank: 434 | cos(CE,aux): -0.9991
+  [seed=137] Epoch 15000 | Test: 99.4% | Rank: 437 | cos(CE,aux): -0.9991
+  [seed=137] Epoch 20000 | Test: 99.7% | Rank: 438 | cos(CE,aux): -0.9992
+  [seed=137] Epoch 25000 | Test: 100.0% | Rank: 439 | cos(CE,aux): -0.9985
+  [seed=137] Epoch 30000 | Test: 100.0% | Rank: 439 | cos(CE,aux): -0.9994
+  [seed=137] Epoch 35000 | Test: 100.0% | Rank: 440 | cos(CE,aux): -0.9970
+  [seed=137] Epoch 40000 | Test: 100.0% | Rank: 440 | cos(CE,aux): -0.9984
+  [seed=137] Epoch 45000 | Test: 100.0% | Rank: 441 | cos(CE,aux): -0.9978
+  [seed=137] Epoch 50000 | Test: 100.0% | Rank: 441 | cos(CE,aux): -0.9984
+
+>>> Seed 2024
+  [seed=2024] Epoch  5000 | Test: 89.0% | Rank: 434 | cos(CE,aux): -0.9973
+  [seed=2024] Epoch 10000 | Test: 98.1% | Rank: 434 | cos(CE,aux): -0.9991
+  [seed=2024] Epoch 15000 | Test: 99.4% | Rank: 436 | cos(CE,aux): -0.9991
+  [seed=2024] Epoch 20000 | Test: 99.8% | Rank: 438 | cos(CE,aux): -0.9993
+  [seed=2024] Epoch 25000 | Test: 99.9% | Rank: 438 | cos(CE,aux): -0.9852
+  [seed=2024] Epoch 30000 | Test: 99.9% | Rank: 439 | cos(CE,aux): -0.9919
+  [seed=2024] Epoch 35000 | Test: 100.0% | Rank: 439 | cos(CE,aux): -0.9979
+  [seed=2024] Epoch 40000 | Test: 99.9% | Rank: 439 | cos(CE,aux): -0.9985
+  [seed=2024] Epoch 45000 | Test: 99.9% | Rank: 440 | cos(CE,aux): -0.9982
+  [seed=2024] Epoch 50000 | Test: 99.9% | Rank: 440 | cos(CE,aux): -0.9982
+
+Results saved to /home/psquare4000b/foundation_model_GP/beta_models/hybrid/t3/results/06_gradient_analysis.json
+Total time: 354s
+
+=== STDERR ===

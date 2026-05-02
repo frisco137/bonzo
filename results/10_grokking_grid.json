@@ -1,0 +1,128 @@
+[
+  {
+    "p": 97,
+    "f_train": 0.3,
+    "mode": "baseline",
+    "epochs_to_grok": null,
+    "time_s": 57.296062707901
+  },
+  {
+    "p": 97,
+    "f_train": 0.3,
+    "mode": "aux",
+    "epochs_to_grok": null,
+    "time_s": 138.86865377426147
+  },
+  {
+    "p": 97,
+    "f_train": 0.4,
+    "mode": "baseline",
+    "epochs_to_grok": null,
+    "time_s": 97.21216011047363
+  },
+  {
+    "p": 97,
+    "f_train": 0.4,
+    "mode": "aux",
+    "epochs_to_grok": null,
+    "time_s": 97.13499855995178
+  },
+  {
+    "p": 97,
+    "f_train": 0.5,
+    "mode": "baseline",
+    "epochs_to_grok": null,
+    "time_s": 73.59756112098694
+  },
+  {
+    "p": 97,
+    "f_train": 0.5,
+    "mode": "aux",
+    "epochs_to_grok": 16500,
+    "time_s": 17.016375064849854
+  },
+  {
+    "p": 137,
+    "f_train": 0.3,
+    "mode": "baseline",
+    "epochs_to_grok": null,
+    "time_s": 79.44595623016357
+  },
+  {
+    "p": 137,
+    "f_train": 0.3,
+    "mode": "aux",
+    "epochs_to_grok": null,
+    "time_s": 130.1642541885376
+  },
+  {
+    "p": 137,
+    "f_train": 0.4,
+    "mode": "baseline",
+    "epochs_to_grok": null,
+    "time_s": 102.23835396766663
+  },
+  {
+    "p": 137,
+    "f_train": 0.4,
+    "mode": "aux",
+    "epochs_to_grok": null,
+    "time_s": 195.278169631958
+  },
+  {
+    "p": 137,
+    "f_train": 0.5,
+    "mode": "baseline",
+    "epochs_to_grok": null,
+    "time_s": 123.06182861328125
+  },
+  {
+    "p": 137,
+    "f_train": 0.5,
+    "mode": "aux",
+    "epochs_to_grok": 7500,
+    "time_s": 19.249722003936768
+  },
+  {
+    "p": 211,
+    "f_train": 0.3,
+    "mode": "baseline",
+    "epochs_to_grok": null,
+    "time_s": 183.4753613471985
+  },
+  {
+    "p": 211,
+    "f_train": 0.3,
+    "mode": "aux",
+    "epochs_to_grok": null,
+    "time_s": 412.5821886062622
+  },
+  {
+    "p": 211,
+    "f_train": 0.4,
+    "mode": "baseline",
+    "epochs_to_grok": null,
+    "time_s": 240.20656323432922
+  },
+  {
+    "p": 211,
+    "f_train": 0.4,
+    "mode": "aux",
+    "epochs_to_grok": 16500,
+    "time_s": 100.55551052093506
+  },
+  {
+    "p": 211,
+    "f_train": 0.5,
+    "mode": "baseline",
+    "epochs_to_grok": null,
+    "time_s": 300.5176157951355
+  },
+  {
+    "p": 211,
+    "f_train": 0.5,
+    "mode": "aux",
+    "epochs_to_grok": 5000,
+    "time_s": 39.64313793182373
+  }
+]

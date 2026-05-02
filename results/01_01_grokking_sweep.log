@@ -1,0 +1,303 @@
+================================================================================
+EXPERIMENT 01: Comprehensive Grokking Sweep (3 seeds × 7 variants × 50k epochs)
+Script: 01_grokking_sweep.py
+Exit code: 0
+Runtime: 1131.4s (18.9 min)
+================================================================================
+
+=== STDOUT ===
+Device: cuda
+Variants: 7, Seeds: 3, Epochs: 50000
+Total runs: 21
+======================================================================
+
+>>> baseline_wd1e-3 | seed=42
+  [baseline_wd1e-3|seed=42] Epoch  5000 | Train: 100.0% | Test: 0.0% | Rank: 365 | ||W||: 143.0
+  [baseline_wd1e-3|seed=42] Epoch 10000 | Train: 100.0% | Test: 0.0% | Rank: 366 | ||W||: 146.7
+  [baseline_wd1e-3|seed=42] Epoch 15000 | Train: 100.0% | Test: 0.0% | Rank: 366 | ||W||: 149.4
+  [baseline_wd1e-3|seed=42] Epoch 20000 | Train: 100.0% | Test: 0.1% | Rank: 248 | ||W||: 179.1
+  [baseline_wd1e-3|seed=42] Epoch 25000 | Train: 100.0% | Test: 0.7% | Rank: 232 | ||W||: 195.4
+  [baseline_wd1e-3|seed=42] Epoch 30000 | Train: 100.0% | Test: 0.7% | Rank: 232 | ||W||: 194.5
+  [baseline_wd1e-3|seed=42] Epoch 35000 | Train: 100.0% | Test: 0.7% | Rank: 227 | ||W||: 194.1
+  [baseline_wd1e-3|seed=42] Epoch 40000 | Train: 100.0% | Test: 0.5% | Rank: 153 | ||W||: 204.0
+  [baseline_wd1e-3|seed=42] Epoch 45000 | Train: 100.0% | Test: 1.2% | Rank: 139 | ||W||: 215.8
+  [baseline_wd1e-3|seed=42] Epoch 50000 | Train: 100.0% | Test: 1.2% | Rank: 139 | ||W||: 214.7
+    Grok onset: None | Elapsed: 45s
+
+>>> baseline_wd1e-3 | seed=137
+  [baseline_wd1e-3|seed=137] Epoch  5000 | Train: 100.0% | Test: 0.0% | Rank: 365 | ||W||: 142.6
+  [baseline_wd1e-3|seed=137] Epoch 10000 | Train: 100.0% | Test: 0.0% | Rank: 366 | ||W||: 146.2
+  [baseline_wd1e-3|seed=137] Epoch 15000 | Train: 100.0% | Test: 0.0% | Rank: 365 | ||W||: 148.9
+  [baseline_wd1e-3|seed=137] Epoch 20000 | Train: 100.0% | Test: 0.2% | Rank: 258 | ||W||: 175.5
+  [baseline_wd1e-3|seed=137] Epoch 25000 | Train: 100.0% | Test: 0.9% | Rank: 229 | ||W||: 196.3
+  [baseline_wd1e-3|seed=137] Epoch 30000 | Train: 100.0% | Test: 0.9% | Rank: 229 | ||W||: 195.3
+  [baseline_wd1e-3|seed=137] Epoch 35000 | Train: 100.0% | Test: 1.0% | Rank: 227 | ||W||: 194.6
+  [baseline_wd1e-3|seed=137] Epoch 40000 | Train: 100.0% | Test: 0.9% | Rank: 183 | ||W||: 199.0
+  [baseline_wd1e-3|seed=137] Epoch 45000 | Train: 100.0% | Test: 2.0% | Rank: 131 | ||W||: 215.5
+  [baseline_wd1e-3|seed=137] Epoch 50000 | Train: 100.0% | Test: 2.1% | Rank: 131 | ||W||: 214.4
+    Grok onset: None | Elapsed: 91s
+
+>>> baseline_wd1e-3 | seed=2024
+  [baseline_wd1e-3|seed=2024] Epoch  5000 | Train: 100.0% | Test: 0.0% | Rank: 364 | ||W||: 142.1
+  [baseline_wd1e-3|seed=2024] Epoch 10000 | Train: 100.0% | Test: 0.0% | Rank: 365 | ||W||: 145.7
+  [baseline_wd1e-3|seed=2024] Epoch 15000 | Train: 100.0% | Test: 0.1% | Rank: 365 | ||W||: 148.3
+  [baseline_wd1e-3|seed=2024] Epoch 20000 | Train: 100.0% | Test: 0.3% | Rank: 253 | ||W||: 175.2
+  [baseline_wd1e-3|seed=2024] Epoch 25000 | Train: 100.0% | Test: 0.6% | Rank: 231 | ||W||: 192.8
+  [baseline_wd1e-3|seed=2024] Epoch 30000 | Train: 100.0% | Test: 0.7% | Rank: 230 | ||W||: 191.8
+  [baseline_wd1e-3|seed=2024] Epoch 35000 | Train: 100.0% | Test: 0.7% | Rank: 224 | ||W||: 191.5
+  [baseline_wd1e-3|seed=2024] Epoch 40000 | Train: 100.0% | Test: 1.0% | Rank: 144 | ||W||: 202.5
+  [baseline_wd1e-3|seed=2024] Epoch 45000 | Train: 100.0% | Test: 1.5% | Rank: 134 | ||W||: 212.3
+  [baseline_wd1e-3|seed=2024] Epoch 50000 | Train: 100.0% | Test: 1.6% | Rank: 134 | ||W||: 211.2
+    Grok onset: None | Elapsed: 138s
+
+>>> aux_0.01 | seed=42
+  [aux_0.01|seed=42] Epoch  5000 | Train: 100.0% | Test: 52.8% | Rank: 434 | ||W||: 140.0
+  [aux_0.01|seed=42] Epoch 10000 | Train: 100.0% | Test: 92.8% | Rank: 435 | ||W||: 166.3
+  [aux_0.01|seed=42] Epoch 15000 | Train: 100.0% | Test: 98.4% | Rank: 437 | ||W||: 230.5
+  [aux_0.01|seed=42] Epoch 20000 | Train: 100.0% | Test: 99.5% | Rank: 438 | ||W||: 319.6
+  [aux_0.01|seed=42] Epoch 25000 | Train: 100.0% | Test: 99.8% | Rank: 438 | ||W||: 386.0
+  [aux_0.01|seed=42] Epoch 30000 | Train: 100.0% | Test: 99.9% | Rank: 438 | ||W||: 426.6
+  [aux_0.01|seed=42] Epoch 35000 | Train: 100.0% | Test: 99.9% | Rank: 438 | ||W||: 454.3
+  [aux_0.01|seed=42] Epoch 40000 | Train: 100.0% | Test: 99.9% | Rank: 438 | ||W||: 475.0
+  [aux_0.01|seed=42] Epoch 45000 | Train: 100.0% | Test: 99.9% | Rank: 439 | ||W||: 491.5
+  [aux_0.01|seed=42] Epoch 50000 | Train: 100.0% | Test: 99.9% | Rank: 439 | ||W||: 505.0
+    Grok onset: 9000 | Elapsed: 196s
+
+>>> aux_0.01 | seed=137
+  [aux_0.01|seed=137] Epoch  5000 | Train: 100.0% | Test: 56.9% | Rank: 433 | ||W||: 139.6
+  [aux_0.01|seed=137] Epoch 10000 | Train: 100.0% | Test: 95.5% | Rank: 433 | ||W||: 165.7
+  [aux_0.01|seed=137] Epoch 15000 | Train: 100.0% | Test: 98.9% | Rank: 434 | ||W||: 229.5
+  [aux_0.01|seed=137] Epoch 20000 | Train: 100.0% | Test: 99.6% | Rank: 435 | ||W||: 318.1
+  [aux_0.01|seed=137] Epoch 25000 | Train: 100.0% | Test: 99.8% | Rank: 434 | ||W||: 384.2
+  [aux_0.01|seed=137] Epoch 30000 | Train: 100.0% | Test: 99.9% | Rank: 434 | ||W||: 424.6
+  [aux_0.01|seed=137] Epoch 35000 | Train: 100.0% | Test: 99.9% | Rank: 434 | ||W||: 452.0
+  [aux_0.01|seed=137] Epoch 40000 | Train: 100.0% | Test: 99.9% | Rank: 434 | ||W||: 472.6
+  [aux_0.01|seed=137] Epoch 45000 | Train: 100.0% | Test: 99.9% | Rank: 434 | ||W||: 489.0
+  [aux_0.01|seed=137] Epoch 50000 | Train: 100.0% | Test: 99.9% | Rank: 435 | ||W||: 502.4
+    Grok onset: 8500 | Elapsed: 255s
+
+>>> aux_0.01 | seed=2024
+  [aux_0.01|seed=2024] Epoch  5000 | Train: 100.0% | Test: 63.4% | Rank: 433 | ||W||: 139.2
+  [aux_0.01|seed=2024] Epoch 10000 | Train: 100.0% | Test: 95.8% | Rank: 433 | ||W||: 165.0
+  [aux_0.01|seed=2024] Epoch 15000 | Train: 100.0% | Test: 99.0% | Rank: 433 | ||W||: 228.3
+  [aux_0.01|seed=2024] Epoch 20000 | Train: 100.0% | Test: 99.8% | Rank: 434 | ||W||: 316.7
+  [aux_0.01|seed=2024] Epoch 25000 | Train: 100.0% | Test: 99.9% | Rank: 433 | ||W||: 382.8
+  [aux_0.01|seed=2024] Epoch 30000 | Train: 100.0% | Test: 99.9% | Rank: 433 | ||W||: 423.1
+  [aux_0.01|seed=2024] Epoch 35000 | Train: 100.0% | Test: 99.9% | Rank: 433 | ||W||: 450.6
+  [aux_0.01|seed=2024] Epoch 40000 | Train: 100.0% | Test: 99.9% | Rank: 433 | ||W||: 471.1
+  [aux_0.01|seed=2024] Epoch 45000 | Train: 100.0% | Test: 99.9% | Rank: 433 | ||W||: 487.4
+  [aux_0.01|seed=2024] Epoch 50000 | Train: 100.0% | Test: 99.9% | Rank: 433 | ||W||: 500.9
+    Grok onset: 8000 | Elapsed: 315s
+
+>>> aux_0.02 | seed=42
+  [aux_0.02|seed=42] Epoch  5000 | Train: 100.0% | Test: 69.9% | Rank: 435 | ||W||: 142.5
+  [aux_0.02|seed=42] Epoch 10000 | Train: 100.0% | Test: 95.0% | Rank: 436 | ||W||: 176.8
+  [aux_0.02|seed=42] Epoch 15000 | Train: 100.0% | Test: 98.8% | Rank: 439 | ||W||: 254.3
+  [aux_0.02|seed=42] Epoch 20000 | Train: 100.0% | Test: 99.6% | Rank: 440 | ||W||: 356.5
+  [aux_0.02|seed=42] Epoch 25000 | Train: 100.0% | Test: 99.9% | Rank: 441 | ||W||: 430.0
+  [aux_0.02|seed=42] Epoch 30000 | Train: 100.0% | Test: 99.9% | Rank: 441 | ||W||: 473.4
+  [aux_0.02|seed=42] Epoch 35000 | Train: 100.0% | Test: 99.9% | Rank: 441 | ||W||: 502.2
+  [aux_0.02|seed=42] Epoch 40000 | Train: 100.0% | Test: 99.9% | Rank: 441 | ||W||: 523.3
+  [aux_0.02|seed=42] Epoch 45000 | Train: 100.0% | Test: 99.9% | Rank: 441 | ||W||: 539.8
+  [aux_0.02|seed=42] Epoch 50000 | Train: 100.0% | Test: 99.9% | Rank: 441 | ||W||: 553.0
+    Grok onset: 8000 | Elapsed: 374s
+
+>>> aux_0.02 | seed=137
+  [aux_0.02|seed=137] Epoch  5000 | Train: 100.0% | Test: 74.6% | Rank: 433 | ||W||: 142.0
+  [aux_0.02|seed=137] Epoch 10000 | Train: 100.0% | Test: 96.5% | Rank: 433 | ||W||: 176.0
+  [aux_0.02|seed=137] Epoch 15000 | Train: 100.0% | Test: 99.2% | Rank: 435 | ||W||: 253.0
+  [aux_0.02|seed=137] Epoch 20000 | Train: 100.0% | Test: 99.7% | Rank: 436 | ||W||: 354.5
+  [aux_0.02|seed=137] Epoch 25000 | Train: 100.0% | Test: 99.8% | Rank: 437 | ||W||: 427.4
+  [aux_0.02|seed=137] Epoch 30000 | Train: 100.0% | Test: 99.9% | Rank: 437 | ||W||: 470.4
+  [aux_0.02|seed=137] Epoch 35000 | Train: 100.0% | Test: 99.9% | Rank: 437 | ||W||: 499.0
+  [aux_0.02|seed=137] Epoch 40000 | Train: 100.0% | Test: 99.9% | Rank: 437 | ||W||: 519.8
+  [aux_0.02|seed=137] Epoch 45000 | Train: 100.0% | Test: 99.9% | Rank: 437 | ||W||: 536.1
+  [aux_0.02|seed=137] Epoch 50000 | Train: 100.0% | Test: 99.9% | Rank: 437 | ||W||: 549.1
+    Grok onset: 7000 | Elapsed: 434s
+
+>>> aux_0.02 | seed=2024
+  [aux_0.02|seed=2024] Epoch  5000 | Train: 100.0% | Test: 79.1% | Rank: 433 | ||W||: 141.5
+  [aux_0.02|seed=2024] Epoch 10000 | Train: 100.0% | Test: 97.0% | Rank: 433 | ||W||: 175.2
+  [aux_0.02|seed=2024] Epoch 15000 | Train: 100.0% | Test: 99.4% | Rank: 434 | ||W||: 251.8
+  [aux_0.02|seed=2024] Epoch 20000 | Train: 100.0% | Test: 99.8% | Rank: 435 | ||W||: 353.4
+  [aux_0.02|seed=2024] Epoch 25000 | Train: 100.0% | Test: 99.9% | Rank: 435 | ||W||: 426.5
+  [aux_0.02|seed=2024] Epoch 30000 | Train: 100.0% | Test: 99.9% | Rank: 435 | ||W||: 469.6
+  [aux_0.02|seed=2024] Epoch 35000 | Train: 100.0% | Test: 100.0% | Rank: 435 | ||W||: 498.2
+  [aux_0.02|seed=2024] Epoch 40000 | Train: 100.0% | Test: 100.0% | Rank: 436 | ||W||: 519.1
+  [aux_0.02|seed=2024] Epoch 45000 | Train: 100.0% | Test: 100.0% | Rank: 436 | ||W||: 535.3
+  [aux_0.02|seed=2024] Epoch 50000 | Train: 100.0% | Test: 100.0% | Rank: 436 | ||W||: 548.4
+    Grok onset: 7000 | Elapsed: 491s
+
+>>> aux_0.05 | seed=42
+  [aux_0.05|seed=42] Epoch  5000 | Train: 100.0% | Test: 82.6% | Rank: 435 | ||W||: 147.3
+  [aux_0.05|seed=42] Epoch 10000 | Train: 100.0% | Test: 96.6% | Rank: 436 | ||W||: 194.1
+  [aux_0.05|seed=42] Epoch 15000 | Train: 100.0% | Test: 98.8% | Rank: 440 | ||W||: 290.0
+  [aux_0.05|seed=42] Epoch 20000 | Train: 100.0% | Test: 99.6% | Rank: 443 | ||W||: 408.2
+  [aux_0.05|seed=42] Epoch 25000 | Train: 100.0% | Test: 99.8% | Rank: 443 | ||W||: 487.9
+  [aux_0.05|seed=42] Epoch 30000 | Train: 100.0% | Test: 99.9% | Rank: 443 | ||W||: 532.1
+  [aux_0.05|seed=42] Epoch 35000 | Train: 100.0% | Test: 99.9% | Rank: 444 | ||W||: 559.9
+  [aux_0.05|seed=42] Epoch 40000 | Train: 100.0% | Test: 99.9% | Rank: 444 | ||W||: 579.4
+  [aux_0.05|seed=42] Epoch 45000 | Train: 100.0% | Test: 99.9% | Rank: 444 | ||W||: 593.9
+  [aux_0.05|seed=42] Epoch 50000 | Train: 100.0% | Test: 99.9% | Rank: 445 | ||W||: 605.3
+    Grok onset: 6500 | Elapsed: 550s
+
+>>> aux_0.05 | seed=137
+  [aux_0.05|seed=137] Epoch  5000 | Train: 100.0% | Test: 86.9% | Rank: 434 | ||W||: 146.8
+  [aux_0.05|seed=137] Epoch 10000 | Train: 100.0% | Test: 97.7% | Rank: 434 | ||W||: 193.2
+  [aux_0.05|seed=137] Epoch 15000 | Train: 100.0% | Test: 99.3% | Rank: 437 | ||W||: 288.9
+  [aux_0.05|seed=137] Epoch 20000 | Train: 100.0% | Test: 99.9% | Rank: 439 | ||W||: 406.8
+  [aux_0.05|seed=137] Epoch 25000 | Train: 100.0% | Test: 99.9% | Rank: 439 | ||W||: 486.3
+  [aux_0.05|seed=137] Epoch 30000 | Train: 100.0% | Test: 100.0% | Rank: 440 | ||W||: 530.3
+  [aux_0.05|seed=137] Epoch 35000 | Train: 100.0% | Test: 100.0% | Rank: 440 | ||W||: 557.8
+  [aux_0.05|seed=137] Epoch 40000 | Train: 100.0% | Test: 100.0% | Rank: 441 | ||W||: 577.2
+  [aux_0.05|seed=137] Epoch 45000 | Train: 100.0% | Test: 100.0% | Rank: 441 | ||W||: 591.6
+  [aux_0.05|seed=137] Epoch 50000 | Train: 100.0% | Test: 100.0% | Rank: 441 | ||W||: 602.9
+    Grok onset: 6000 | Elapsed: 610s
+
+>>> aux_0.05 | seed=2024
+  [aux_0.05|seed=2024] Epoch  5000 | Train: 100.0% | Test: 88.6% | Rank: 434 | ||W||: 146.4
+  [aux_0.05|seed=2024] Epoch 10000 | Train: 100.0% | Test: 98.1% | Rank: 434 | ||W||: 192.5
+  [aux_0.05|seed=2024] Epoch 15000 | Train: 100.0% | Test: 99.4% | Rank: 436 | ||W||: 287.7
+  [aux_0.05|seed=2024] Epoch 20000 | Train: 100.0% | Test: 99.8% | Rank: 437 | ||W||: 405.5
+  [aux_0.05|seed=2024] Epoch 25000 | Train: 100.0% | Test: 99.9% | Rank: 438 | ||W||: 485.3
+  [aux_0.05|seed=2024] Epoch 30000 | Train: 100.0% | Test: 99.9% | Rank: 438 | ||W||: 529.4
+  [aux_0.05|seed=2024] Epoch 35000 | Train: 100.0% | Test: 99.9% | Rank: 439 | ||W||: 557.0
+  [aux_0.05|seed=2024] Epoch 40000 | Train: 100.0% | Test: 99.9% | Rank: 439 | ||W||: 576.4
+  [aux_0.05|seed=2024] Epoch 45000 | Train: 100.0% | Test: 100.0% | Rank: 439 | ||W||: 590.9
+  [aux_0.05|seed=2024] Epoch 50000 | Train: 100.0% | Test: 100.0% | Rank: 440 | ||W||: 602.2
+    Grok onset: 5500 | Elapsed: 669s
+
+>>> aux_0.10 | seed=42
+  [aux_0.10|seed=42] Epoch  5000 | Train: 100.0% | Test: 87.9% | Rank: 435 | ||W||: 152.3
+  [aux_0.10|seed=42] Epoch 10000 | Train: 100.0% | Test: 97.5% | Rank: 437 | ||W||: 209.8
+  [aux_0.10|seed=42] Epoch 15000 | Train: 100.0% | Test: 99.2% | Rank: 441 | ||W||: 320.0
+  [aux_0.10|seed=42] Epoch 20000 | Train: 100.0% | Test: 99.5% | Rank: 443 | ||W||: 449.2
+  [aux_0.10|seed=42] Epoch 25000 | Train: 100.0% | Test: 99.8% | Rank: 444 | ||W||: 531.5
+  [aux_0.10|seed=42] Epoch 30000 | Train: 100.0% | Test: 99.9% | Rank: 445 | ||W||: 574.0
+  [aux_0.10|seed=42] Epoch 35000 | Train: 100.0% | Test: 97.7% | Rank: 444 | ||W||: 596.0
+  [aux_0.10|seed=42] Epoch 40000 | Train: 100.0% | Test: 98.1% | Rank: 447 | ||W||: 627.8
+  [aux_0.10|seed=42] Epoch 45000 | Train: 100.0% | Test: 98.2% | Rank: 448 | ||W||: 665.2
+  [aux_0.10|seed=42] Epoch 50000 | Train: 100.0% | Test: 98.2% | Rank: 449 | ||W||: 693.4
+    Grok onset: 6000 | Elapsed: 727s
+
+>>> aux_0.10 | seed=137
+  [aux_0.10|seed=137] Epoch  5000 | Train: 100.0% | Test: 91.0% | Rank: 433 | ||W||: 151.8
+  [aux_0.10|seed=137] Epoch 10000 | Train: 100.0% | Test: 98.0% | Rank: 434 | ||W||: 208.7
+  [aux_0.10|seed=137] Epoch 15000 | Train: 100.0% | Test: 99.1% | Rank: 437 | ||W||: 318.1
+  [aux_0.10|seed=137] Epoch 20000 | Train: 100.0% | Test: 99.6% | Rank: 442 | ||W||: 445.5
+  [aux_0.10|seed=137] Epoch 25000 | Train: 100.0% | Test: 87.1% | Rank: 433 | ||W||: 525.4
+  [aux_0.10|seed=137] Epoch 30000 | Train: 100.0% | Test: 98.7% | Rank: 439 | ||W||: 555.7
+  [aux_0.10|seed=137] Epoch 35000 | Train: 100.0% | Test: 98.8% | Rank: 441 | ||W||: 603.2
+  [aux_0.10|seed=137] Epoch 40000 | Train: 100.0% | Test: 98.8% | Rank: 442 | ||W||: 645.4
+  [aux_0.10|seed=137] Epoch 45000 | Train: 100.0% | Test: 98.9% | Rank: 443 | ||W||: 674.2
+  [aux_0.10|seed=137] Epoch 50000 | Train: 100.0% | Test: 98.9% | Rank: 443 | ||W||: 693.9
+    Grok onset: 5000 | Elapsed: 784s
+
+>>> aux_0.10 | seed=2024
+  [aux_0.10|seed=2024] Epoch  5000 | Train: 100.0% | Test: 92.4% | Rank: 434 | ||W||: 151.4
+  [aux_0.10|seed=2024] Epoch 10000 | Train: 100.0% | Test: 98.3% | Rank: 435 | ||W||: 208.2
+  [aux_0.10|seed=2024] Epoch 15000 | Train: 100.0% | Test: 99.5% | Rank: 438 | ||W||: 317.6
+  [aux_0.10|seed=2024] Epoch 20000 | Train: 100.0% | Test: 99.9% | Rank: 440 | ||W||: 445.8
+  [aux_0.10|seed=2024] Epoch 25000 | Train: 100.0% | Test: 98.5% | Rank: 437 | ||W||: 511.1
+  [aux_0.10|seed=2024] Epoch 30000 | Train: 100.0% | Test: 99.0% | Rank: 440 | ||W||: 562.9
+  [aux_0.10|seed=2024] Epoch 35000 | Train: 100.0% | Test: 99.0% | Rank: 441 | ||W||: 614.9
+  [aux_0.10|seed=2024] Epoch 40000 | Train: 100.0% | Test: 99.1% | Rank: 442 | ||W||: 651.4
+  [aux_0.10|seed=2024] Epoch 45000 | Train: 100.0% | Test: 99.1% | Rank: 442 | ||W||: 675.5
+  [aux_0.10|seed=2024] Epoch 50000 | Train: 100.0% | Test: 99.0% | Rank: 443 | ||W||: 692.6
+    Grok onset: 4500 | Elapsed: 845s
+
+>>> detach_0.05 | seed=42
+  [detach_0.05|seed=42] Epoch  5000 | Train: 100.0% | Test: 0.0% | Rank: 365 | ||W||: 143.0
+  [detach_0.05|seed=42] Epoch 10000 | Train: 100.0% | Test: 0.0% | Rank: 366 | ||W||: 146.7
+  [detach_0.05|seed=42] Epoch 15000 | Train: 100.0% | Test: 0.0% | Rank: 366 | ||W||: 149.4
+  [detach_0.05|seed=42] Epoch 20000 | Train: 100.0% | Test: 0.1% | Rank: 248 | ||W||: 179.2
+  [detach_0.05|seed=42] Epoch 25000 | Train: 100.0% | Test: 0.4% | Rank: 233 | ||W||: 196.1
+  [detach_0.05|seed=42] Epoch 30000 | Train: 100.0% | Test: 0.4% | Rank: 233 | ||W||: 195.1
+  [detach_0.05|seed=42] Epoch 35000 | Train: 100.0% | Test: 0.4% | Rank: 229 | ||W||: 194.7
+  [detach_0.05|seed=42] Epoch 40000 | Train: 100.0% | Test: 0.5% | Rank: 160 | ||W||: 203.1
+  [detach_0.05|seed=42] Epoch 45000 | Train: 100.0% | Test: 1.3% | Rank: 148 | ||W||: 214.7
+  [detach_0.05|seed=42] Epoch 50000 | Train: 100.0% | Test: 1.3% | Rank: 148 | ||W||: 213.6
+    Grok onset: None | Elapsed: 893s
+
+>>> detach_0.05 | seed=137
+  [detach_0.05|seed=137] Epoch  5000 | Train: 100.0% | Test: 0.0% | Rank: 365 | ||W||: 142.6
+  [detach_0.05|seed=137] Epoch 10000 | Train: 100.0% | Test: 0.0% | Rank: 366 | ||W||: 146.2
+  [detach_0.05|seed=137] Epoch 15000 | Train: 100.0% | Test: 0.0% | Rank: 365 | ||W||: 148.8
+  [detach_0.05|seed=137] Epoch 20000 | Train: 100.0% | Test: 0.2% | Rank: 257 | ||W||: 175.7
+  [detach_0.05|seed=137] Epoch 25000 | Train: 100.0% | Test: 1.1% | Rank: 226 | ||W||: 194.4
+  [detach_0.05|seed=137] Epoch 30000 | Train: 100.0% | Test: 1.1% | Rank: 226 | ||W||: 193.5
+  [detach_0.05|seed=137] Epoch 35000 | Train: 100.0% | Test: 1.0% | Rank: 214 | ||W||: 193.8
+  [detach_0.05|seed=137] Epoch 40000 | Train: 100.0% | Test: 1.4% | Rank: 108 | ||W||: 213.9
+  [detach_0.05|seed=137] Epoch 45000 | Train: 100.0% | Test: 2.1% | Rank: 143 | ||W||: 213.0
+  [detach_0.05|seed=137] Epoch 50000 | Train: 100.0% | Test: 2.2% | Rank: 142 | ||W||: 212.0
+    Grok onset: None | Elapsed: 940s
+
+>>> detach_0.05 | seed=2024
+  [detach_0.05|seed=2024] Epoch  5000 | Train: 100.0% | Test: 0.0% | Rank: 364 | ||W||: 142.1
+  [detach_0.05|seed=2024] Epoch 10000 | Train: 100.0% | Test: 0.0% | Rank: 365 | ||W||: 145.7
+  [detach_0.05|seed=2024] Epoch 15000 | Train: 100.0% | Test: 0.2% | Rank: 365 | ||W||: 148.3
+  [detach_0.05|seed=2024] Epoch 20000 | Train: 100.0% | Test: 0.3% | Rank: 253 | ||W||: 175.1
+  [detach_0.05|seed=2024] Epoch 25000 | Train: 100.0% | Test: 1.0% | Rank: 234 | ||W||: 193.1
+  [detach_0.05|seed=2024] Epoch 30000 | Train: 100.0% | Test: 0.9% | Rank: 234 | ||W||: 192.1
+  [detach_0.05|seed=2024] Epoch 35000 | Train: 100.0% | Test: 1.0% | Rank: 231 | ||W||: 191.5
+  [detach_0.05|seed=2024] Epoch 40000 | Train: 100.0% | Test: 0.9% | Rank: 182 | ||W||: 196.5
+  [detach_0.05|seed=2024] Epoch 45000 | Train: 100.0% | Test: 1.5% | Rank: 131 | ||W||: 213.5
+  [detach_0.05|seed=2024] Epoch 50000 | Train: 100.0% | Test: 1.4% | Rank: 131 | ||W||: 212.4
+    Grok onset: None | Elapsed: 990s
+
+>>> high_l2_wd5e-2 | seed=42
+  [high_l2_wd5e-2|seed=42] Epoch  5000 | Train: 100.0% | Test: 0.1% | Rank: 367 | ||W||: 123.5
+  [high_l2_wd5e-2|seed=42] Epoch 10000 | Train: 100.0% | Test: 1.8% | Rank: 369 | ||W||: 115.9
+  [high_l2_wd5e-2|seed=42] Epoch 15000 | Train: 100.0% | Test: 17.1% | Rank: 366 | ||W||: 110.2
+  [high_l2_wd5e-2|seed=42] Epoch 20000 | Train: 100.0% | Test: 45.2% | Rank: 309 | ||W||: 114.3
+  [high_l2_wd5e-2|seed=42] Epoch 25000 | Train: 100.0% | Test: 69.9% | Rank: 141 | ||W||: 122.8
+  [high_l2_wd5e-2|seed=42] Epoch 30000 | Train: 100.0% | Test: 87.8% | Rank: 163 | ||W||: 103.9
+  [high_l2_wd5e-2|seed=42] Epoch 35000 | Train: 100.0% | Test: 96.9% | Rank: 201 | ||W||: 100.6
+  [high_l2_wd5e-2|seed=42] Epoch 40000 | Train: 100.0% | Test: 99.1% | Rank: 191 | ||W||: 102.6
+  [high_l2_wd5e-2|seed=42] Epoch 45000 | Train: 100.0% | Test: 93.1% | Rank: 119 | ||W||: 111.0
+  [high_l2_wd5e-2|seed=42] Epoch 50000 | Train: 100.0% | Test: 98.4% | Rank: 125 | ||W||: 87.3
+    Grok onset: 31000 | Elapsed: 1034s
+
+>>> high_l2_wd5e-2 | seed=137
+  [high_l2_wd5e-2|seed=137] Epoch  5000 | Train: 100.0% | Test: 0.0% | Rank: 367 | ||W||: 123.0
+  [high_l2_wd5e-2|seed=137] Epoch 10000 | Train: 100.0% | Test: 2.8% | Rank: 367 | ||W||: 115.1
+  [high_l2_wd5e-2|seed=137] Epoch 15000 | Train: 100.0% | Test: 23.9% | Rank: 361 | ||W||: 109.3
+  [high_l2_wd5e-2|seed=137] Epoch 20000 | Train: 100.0% | Test: 59.0% | Rank: 336 | ||W||: 106.7
+  [high_l2_wd5e-2|seed=137] Epoch 25000 | Train: 100.0% | Test: 78.4% | Rank: 136 | ||W||: 136.2
+  [high_l2_wd5e-2|seed=137] Epoch 30000 | Train: 100.0% | Test: 89.3% | Rank: 137 | ||W||: 107.3
+  [high_l2_wd5e-2|seed=137] Epoch 35000 | Train: 100.0% | Test: 98.0% | Rank: 175 | ||W||: 99.1
+  [high_l2_wd5e-2|seed=137] Epoch 40000 | Train: 100.0% | Test: 99.4% | Rank: 199 | ||W||: 99.1
+  [high_l2_wd5e-2|seed=137] Epoch 45000 | Train: 100.0% | Test: 99.9% | Rank: 133 | ||W||: 105.2
+  [high_l2_wd5e-2|seed=137] Epoch 50000 | Train: 100.0% | Test: 98.0% | Rank: 115 | ||W||: 101.9
+    Grok onset: 30500 | Elapsed: 1081s
+
+>>> high_l2_wd5e-2 | seed=2024
+  [high_l2_wd5e-2|seed=2024] Epoch  5000 | Train: 100.0% | Test: 0.1% | Rank: 366 | ||W||: 122.6
+  [high_l2_wd5e-2|seed=2024] Epoch 10000 | Train: 100.0% | Test: 3.9% | Rank: 365 | ||W||: 114.4
+  [high_l2_wd5e-2|seed=2024] Epoch 15000 | Train: 100.0% | Test: 25.5% | Rank: 360 | ||W||: 108.5
+  [high_l2_wd5e-2|seed=2024] Epoch 20000 | Train: 100.0% | Test: 59.1% | Rank: 326 | ||W||: 107.8
+  [high_l2_wd5e-2|seed=2024] Epoch 25000 | Train: 100.0% | Test: 77.1% | Rank: 134 | ||W||: 129.5
+  [high_l2_wd5e-2|seed=2024] Epoch 30000 | Train: 100.0% | Test: 92.4% | Rank: 139 | ||W||: 103.7
+  [high_l2_wd5e-2|seed=2024] Epoch 35000 | Train: 100.0% | Test: 98.7% | Rank: 180 | ||W||: 98.7
+  [high_l2_wd5e-2|seed=2024] Epoch 40000 | Train: 100.0% | Test: 99.8% | Rank: 198 | ||W||: 99.7
+  [high_l2_wd5e-2|seed=2024] Epoch 45000 | Train: 100.0% | Test: 99.9% | Rank: 46 | ||W||: 121.9
+  [high_l2_wd5e-2|seed=2024] Epoch 50000 | Train: 100.0% | Test: 98.9% | Rank: 135 | ||W||: 94.6
+    Grok onset: 29000 | Elapsed: 1129s
+
+Results saved to /home/psquare4000b/foundation_model_GP/beta_models/hybrid/t3/results/01_grokking_sweep.json
+
+==========================================================================================
+Variant                   Grok Onset (mean±std)     Final Test Acc       Final Rank     
+==========================================================================================
+baseline_wd1e-3           Never                     1.7±0.4%   135±4
+aux_0.01                  8500±408                  99.9±0.0%   435±2
+aux_0.02                  7333±471                  100.0±0.0%   438±2
+aux_0.05                  6000±408                  100.0±0.0%   442±2
+aux_0.10                  5167±624                  98.7±0.4%   445±3
+detach_0.05               Never                     1.6±0.4%   140±7
+high_l2_wd5e-2            30167±850                 98.4±0.4%   125±8
+==========================================================================================
+
+Total time: 1130s
+
+=== STDERR ===
